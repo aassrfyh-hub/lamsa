@@ -361,7 +361,7 @@ header .hs{gap:2px}header .ic{width:38px;height:38px}header .ic svg{width:21px;h
 <style id="motion">
 .side,.sheet,.cartp{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
 .side>.ph{position:sticky;top:0;z-index:2;background:var(--surface);padding:0 16px 8px;flex:none}
-.side>#menu{flex:none;padding:0 12px}.side>.mi{flex:none;margin:5px 12px;width:auto}
+.side>#menu{flex:none;padding:0 12px}.side>.mi{flex:none;margin:5px 12px;width:auto;border:0;border-radius:16px;background:var(--tile)}
 .side{padding-bottom:calc(28px + env(safe-area-inset-bottom,0px))}
 body:has(.pan.open){overflow:hidden}
 :root{--ease:cubic-bezier(.22,1,.36,1)}
@@ -417,6 +417,23 @@ body:has(.pan.open){overflow:hidden}
 .ob.open .obm button:nth-child(11){animation-delay:0.44s}
 @media (prefers-reduced-motion:reduce){.pan,.pan *,.obm button{animation:none!important;transition-duration:.01ms!important}}
 </style>
+<style id="footer-v2">
+footer{margin-top:40px;background:linear-gradient(165deg,var(--wine),color-mix(in srgb,var(--mid) 70%,var(--wine)));border-radius:32px 32px 0 0;padding:30px 18px calc(92px + env(safe-area-inset-bottom,0px));color:rgba(255,255,255,.78);font-size:.86rem;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.fb{display:flex;align-items:center;gap:10px}
+.fb .fm{width:34px;height:34px;filter:drop-shadow(0 6px 12px rgba(0,0,0,.35))}
+.fb b{font-size:1.3rem;font-weight:800;color:#fff;line-height:1.5;padding-bottom:.1em}
+footer #soc{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+footer #soc:empty{display:none}
+footer #soc a{margin:0;background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.18);padding:7px 16px;font-weight:700;font-size:.85rem}
+.fn{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:340px}
+.fc{display:inline-flex;align-items:center;gap:5px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff;border-radius:999px;padding:8px 16px;font-size:.84rem;font-weight:700;font-family:inherit;transition:transform .2s,background-color .25s}
+.fc:active{transform:scale(.96);background:rgba(255,255,255,.16)}
+.fc .oi-i{width:15px;height:15px}
+.ft{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;color:rgba(255,255,255,.7)}
+.ft i{width:4px;height:4px;border-radius:50%;background:currentColor;opacity:.6}
+footer small{color:rgba(255,255,255,.5);font-size:.76rem}
+body:has(.wf.on) .up{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+</style>
 </head>
 <body>
 <div class="bgs" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -460,7 +477,7 @@ body:has(.pan.open){overflow:hidden}
 <div class="band"><b id="bt">خصم يصل إلى ٤٠٪ على المجموعات</b><div id="cdn"></div></div>
 
 <div class="tl"><select id="so" aria-label="ترتيب"><option value="">الأحدث</option><option value="a">الأرخص</option><option value="d">الأغلى</option></select></div><main id="list"></main>
-<footer><div><span class="sn">سازين</span> © 2026 – الدفع عند الاستلام – توصيل لجميع المحافظات</div><div id="soc"></div><button class="x" data-ab style="background:none;border:0;color:var(--red)">من نحن · التوصيل · الإرجاع</button><button class="x" data-prf style="background:none;border:0;color:var(--red);display:block;margin:6px auto 0"><svg class="oi-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9a2.7 2.7 0 005.3 0 2.7 2.7 0 005.4 0A2.7 2.7 0 0020 9v11H4z"/><path d="M10 20v-5h4v5"/></svg> بروفايل المحل</button></footer>
+<footer><div class="fb"><svg class="fm" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="var(--red)"/><circle cx="24" cy="24" r="20.500" fill="none" stroke="#fff" stroke-opacity=".38"/><rect x="18.500" y="27" width="11" height="10" rx="2.200" fill="#fff"/><rect x="19.500" y="23.500" width="9" height="4" rx="1" fill="#fff" fill-opacity=".72"/><path d="M20 23.500V17.500Q20 14.500 24.500 11.500L28 15.200V23.500Z" fill="#fff"/><path d="M35.500 11l1 2.500 2.500 1-2.500 1-1 2.500-1-2.500-2.500-1 2.500-1z" fill="#fff"/></svg><b class="sn">سازين</b></div><div id="soc"></div><nav class="fn"><button class="fc" data-ab>من نحن</button><button class="fc" data-ab>التوصيل</button><button class="fc" data-ab>الإرجاع</button><button class="fc" data-prf><svg class="oi-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9a2.7 2.7 0 005.3 0 2.7 2.7 0 005.4 0A2.7 2.7 0 0020 9v11H4z"/><path d="M10 20v-5h4v5"/></svg> بروفايل المحل</button></nav><div class="ft"><span>الدفع عند الاستلام</span><i></i><span>توصيل لجميع المحافظات</span></div><small>© 2026 <span class="sn">سازين</span></small></footer>
 
 <button class="up" id="up" aria-label="للأعلى"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <div class="veil" id="vl"></div>
