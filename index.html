@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>لمسة كوزمتك</title>
+<title>سازين</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2223%22%20fill%3D%22%23a3283f%22/%3E%3Crect%20x%3D%2218.5%22%20y%3D%2227%22%20width%3D%2211%22%20height%3D%2210%22%20rx%3D%222.2%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2219.5%22%20y%3D%2223.5%22%20width%3D%229%22%20height%3D%224%22%20rx%3D%221%22%20fill%3D%22%23fff%22%20fill-opacity%3D%22.72%22/%3E%3Cpath%20d%3D%22M20%2023.5V17.5Q20%2014.5%2024.5%2011.5L28%2015.2V23.5Z%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M35.5%2011l1%202.5%202.500%201-2.500%201-1%202.500-1-2.500-2.500-1%202.500-1z%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap">
 <script>try{var s=localStorage.getItem("theme");if(s)document.documentElement.dataset.theme=s}catch(e){}</script>
 <style>
@@ -288,7 +289,7 @@ window.LAMSA_SHIM=async()=>{
 </script>
 
 <style id="lamsa-refined">
-/* ===== لمسة – مظهر أرقى وألطف ===== */
+/* ===== سازين – مظهر أرقى وألطف ===== */
 :root{--bg:#fbf8f5;--surface:#fff;--ink:#2a2430;--muted:#8a8290;--red:#a3283f;--wine:#3d1020;--mid:#7d1f35;--line:#efe8e2;--tile:#f6efea;--r:22px;--sh:0 1px 2px rgba(60,30,40,.04),0 10px 30px -12px rgba(60,30,40,.16)}
 body{letter-spacing:.005em;-webkit-font-smoothing:antialiased}
 button,.card,.tile,.pan,input,select,textarea{transition:background-color .25s,color .25s,border-color .25s,box-shadow .3s,transform .3s}
@@ -342,10 +343,84 @@ header{background:color-mix(in srgb,var(--surface) 82%,transparent);-webkit-back
 footer{color:var(--muted);font-size:.85rem}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<style id="logo-v2">
+.logo b{line-height:1.5;padding:.12em .1em .28em;margin:-.12em -.1em -.28em;overflow:visible}
+header .hs{gap:2px}header .ic{width:38px;height:38px}header .ic svg{width:21px;height:21px}
+.logo b{max-width:none;overflow:visible}
+.logo{flex-direction:row;gap:6px;align-items:center;min-width:0}
+.logo .lm{width:26px;height:26px;flex:none;filter:drop-shadow(0 4px 8px color-mix(in srgb,var(--red) 35%,transparent))}
+.logo .lt{display:flex;flex-direction:column;align-items:center;gap:3px;line-height:1}
+.logo b{font-size:1.08rem;font-weight:800;max-width:26vw;letter-spacing:0}
+.logo i{font-size:.5rem;letter-spacing:.3em;margin-top:0;padding-inline-start:.34em}
+#splash .logo{flex-direction:column;gap:14px}
+#splash .logo .lm{width:76px;height:76px;filter:drop-shadow(0 12px 22px color-mix(in srgb,var(--red) 40%,transparent));animation:lmpop .9s cubic-bezier(.2,.9,.3,1.3) backwards}
+#splash .logo b{font-size:2.1rem;max-width:80vw}
+#splash .logo i{font-size:.8rem}
+@keyframes lmpop{from{transform:scale(.4) rotate(-12deg);opacity:0}to{transform:none;opacity:1}}
+</style>
+<style id="motion">
+.side,.sheet,.cartp{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.side>.ph{position:sticky;top:0;z-index:2;background:var(--surface);padding:0 16px 8px;flex:none}
+.side>#menu{flex:none;padding:0 12px}.side>.mi{flex:none;margin:5px 12px;width:auto}
+.side{padding-bottom:calc(28px + env(safe-area-inset-bottom,0px))}
+body:has(.pan.open){overflow:hidden}
+:root{--ease:cubic-bezier(.22,1,.36,1)}
+.pan{transition:transform .55s var(--ease),box-shadow .3s,background-color .25s,color .25s!important;will-change:transform}
+.veil{transition:opacity .45s ease!important}
+.side.open{box-shadow:-30px 0 70px -20px rgba(40,15,25,.45)}
+@keyframes pin{from{opacity:0;transform:translateX(36px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes pinl{from{opacity:0;transform:translateX(-36px)}to{opacity:1;transform:none}}
+@keyframes pup{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.side.open>.ph,.side.open #menu .mi{animation:pin .6s var(--ease) backwards}
+.cartp.open>*{animation:pinl .55s var(--ease) backwards}
+.sheet.open>*{animation:pup .55s var(--ease) backwards}
+.ob.open .obm{animation:none}.ob.open .obm button{animation:pup .42s var(--ease) backwards}
+.obt i{transition:transform .35s var(--ease)}
+.mi,.obm button,.go,.add,.oc{transition:transform .2s var(--ease),background-color .25s,box-shadow .3s}
+.mi:active,.obm button:active,.go:active,.add:active,.oc:active{transform:scale(.97)}
+.side.open>.ph{animation-delay:.05s}
+.side.open #menu .mi:nth-child(1){animation-delay:0.15s}
+.side.open #menu .mi:nth-child(2){animation-delay:0.19s}
+.side.open #menu .mi:nth-child(3){animation-delay:0.24s}
+.side.open #menu .mi:nth-child(4){animation-delay:0.28s}
+.side.open #menu .mi:nth-child(5){animation-delay:0.32s}
+.side.open #menu .mi:nth-child(6){animation-delay:0.37s}
+.side.open #menu .mi:nth-child(7){animation-delay:0.42s}
+.side.open #menu .mi:nth-child(8){animation-delay:0.46s}
+.side.open #menu .mi:nth-child(9){animation-delay:0.51s}
+.side.open #menu .mi:nth-child(10){animation-delay:0.55s}
+.side.open #menu .mi:nth-child(11){animation-delay:0.59s}
+.side.open #menu .mi:nth-child(12){animation-delay:0.64s}
+.side.open #menu .mi:nth-child(13){animation-delay:0.68s}
+.side.open #menu .mi:nth-child(14){animation-delay:0.73s}
+.sheet.open>:nth-child(1){animation-delay:0.05s}
+.cartp.open>:nth-child(1){animation-delay:0.05s}
+.sheet.open>:nth-child(2){animation-delay:0.11s}
+.cartp.open>:nth-child(2){animation-delay:0.11s}
+.sheet.open>:nth-child(3){animation-delay:0.17s}
+.cartp.open>:nth-child(3){animation-delay:0.17s}
+.sheet.open>:nth-child(4){animation-delay:0.23s}
+.cartp.open>:nth-child(4){animation-delay:0.23s}
+.sheet.open>:nth-child(5){animation-delay:0.29s}
+.cartp.open>:nth-child(5){animation-delay:0.29s}
+.sheet.open>:nth-child(n+6){animation-delay:.33s}.cartp.open>:nth-child(n+6){animation-delay:.33s}
+.ob.open .obm button:nth-child(1){animation-delay:0.04s}
+.ob.open .obm button:nth-child(2){animation-delay:0.08s}
+.ob.open .obm button:nth-child(3){animation-delay:0.12s}
+.ob.open .obm button:nth-child(4){animation-delay:0.16s}
+.ob.open .obm button:nth-child(5){animation-delay:0.20s}
+.ob.open .obm button:nth-child(6){animation-delay:0.24s}
+.ob.open .obm button:nth-child(7){animation-delay:0.28s}
+.ob.open .obm button:nth-child(8){animation-delay:0.32s}
+.ob.open .obm button:nth-child(9){animation-delay:0.36s}
+.ob.open .obm button:nth-child(10){animation-delay:0.40s}
+.ob.open .obm button:nth-child(11){animation-delay:0.44s}
+@media (prefers-reduced-motion:reduce){.pan,.pan *,.obm button{animation:none!important;transition-duration:.01ms!important}}
+</style>
 </head>
 <body>
 <div class="bgs" aria-hidden="true"><i></i><i></i><i></i></div>
-<div id="splash"><div class="sp"><span class="rg"></span><span class="rg"></span><div class="logo"><b>لمسة</b><i>Cosmetics</i></div><s style="top:30px;right:50px"></s><s style="top:70px;left:30px;animation-delay:-.6s;width:12px;height:12px"></s><s style="bottom:50px;right:30px;animation-delay:-1.1s;width:12px;height:12px"></s><s style="bottom:36px;left:60px;animation-delay:-.3s"></s></div></div>
+<div id="splash"><div class="sp"><span class="rg"></span><span class="rg"></span><div class="logo"><svg class="lm" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="var(--red)"/><circle cx="24" cy="24" r="20.500" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="1"/><rect x="18.500" y="27" width="11" height="10" rx="2.200" fill="#fff"/><rect x="19.500" y="23.500" width="9" height="4" rx="1" fill="#fff" fill-opacity=".72"/><path d="M20 23.500V17.500Q20 14.500 24.500 11.500L28 15.200V23.500Z" fill="#fff"/><path d="M35.500 11l1 2.500 2.500 1-2.500 1-1 2.500-1-2.500-2.500-1 2.500-1z" fill="#fff"/></svg><span class="lt"><b>سازين</b><i>Cosmetics</i></span></div><s style="top:30px;right:50px"></s><s style="top:70px;left:30px;animation-delay:-.6s;width:12px;height:12px"></s><s style="bottom:50px;right:30px;animation-delay:-1.1s;width:12px;height:12px"></s><s style="bottom:36px;left:60px;animation-delay:-.3s"></s></div></div>
 <div class="promo" id="promo"><span>شحن وتوصيل مجاني للطلبات فوق ٥٠,٠٠٠ د.ع</span><button id="px" aria-label="إغلاق">×</button></div>
 
 <header>
@@ -354,7 +429,7 @@ footer{color:var(--muted);font-size:.85rem}
     <button class="ic" id="thm" aria-label="الوضع الداكن"></button>
     <button class="ic" id="ac" aria-label="حسابي"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4-6 8-6s7 1.500 8 6"/></svg></button>
   </div>
-  <div class="logo"><b>لمسة</b><i>Cosmetics</i></div>
+  <div class="logo"><svg class="lm" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="var(--red)"/><circle cx="24" cy="24" r="20.500" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="1"/><rect x="18.500" y="27" width="11" height="10" rx="2.200" fill="#fff"/><rect x="19.500" y="23.500" width="9" height="4" rx="1" fill="#fff" fill-opacity=".72"/><path d="M20 23.500V17.500Q20 14.500 24.500 11.500L28 15.200V23.500Z" fill="#fff"/><path d="M35.500 11l1 2.500 2.500 1-2.500 1-1 2.500-1-2.500-2.500-1 2.500-1z" fill="#fff"/></svg><span class="lt"><b>سازين</b><i>Cosmetics</i></span></div>
   <div class="hs" style="justify-content:flex-end">
     <button class="ic" id="ow" aria-label="وضع المالك"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></button>
     <button class="ic" id="sr" aria-label="بحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
@@ -385,7 +460,7 @@ footer{color:var(--muted);font-size:.85rem}
 <div class="band"><b id="bt">خصم يصل إلى ٤٠٪ على المجموعات</b><div id="cdn"></div></div>
 
 <div class="tl"><select id="so" aria-label="ترتيب"><option value="">الأحدث</option><option value="a">الأرخص</option><option value="d">الأغلى</option></select></div><main id="list"></main>
-<footer><div><span class="sn">لمسة كوزمتك</span> © 2026 – الدفع عند الاستلام – توصيل لجميع المحافظات</div><div id="soc"></div><button class="x" data-ab style="background:none;border:0;color:var(--red)">من نحن · التوصيل · الإرجاع</button><button class="x" data-prf style="background:none;border:0;color:var(--red);display:block;margin:6px auto 0"><svg class="oi-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9a2.7 2.7 0 005.3 0 2.7 2.7 0 005.4 0A2.7 2.7 0 0020 9v11H4z"/><path d="M10 20v-5h4v5"/></svg> بروفايل المحل</button></footer>
+<footer><div><span class="sn">سازين</span> © 2026 – الدفع عند الاستلام – توصيل لجميع المحافظات</div><div id="soc"></div><button class="x" data-ab style="background:none;border:0;color:var(--red)">من نحن · التوصيل · الإرجاع</button><button class="x" data-prf style="background:none;border:0;color:var(--red);display:block;margin:6px auto 0"><svg class="oi-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9a2.7 2.7 0 005.3 0 2.7 2.7 0 005.4 0A2.7 2.7 0 0020 9v11H4z"/><path d="M10 20v-5h4v5"/></svg> بروفايل المحل</button></footer>
 
 <button class="up" id="up" aria-label="للأعلى"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <div class="veil" id="vl"></div>
@@ -432,7 +507,7 @@ footer{color:var(--muted);font-size:.85rem}
 <aside class="pan sheet" id="stgp" aria-label="الإعدادات"><div class="ph"><span>الإعدادات</span><button class="x" data-close aria-label="إغلاق">×</button></div><input id="wa" inputmode="tel" placeholder="رقم واتساب الطلبات: 9647XXXXXXXXX"><button class="go" data-wa style="margin-top:10px">حفظ الرقم</button><label class="sw"><input id="st_oo" type="checkbox"> استقبال الطلبات (إضافة المنتجات للسلة)</label><select id="st_fx" aria-label="تأثير الفصول"><option value="auto">تلقائي حسب الفصل</option><option value="winter">شتاء ❄️</option><option value="spring">ربيع 🌸</option><option value="summer">صيف ✨</option><option value="autumn">خريف 🍂</option><option value="off">بدون تأثير</option></select></aside>
 <aside class="pan sheet" id="abt" aria-label="من نحن"><div class="ph"><span>من نحن</span><button class="x" data-close aria-label="إغلاق">×</button></div><div id="abb" style="white-space:pre-wrap"></div><h3 class="abh">حساباتنا</h3><div id="abl" class="abl"></div></aside>
 <script>
-let SN="لمسة كوزمتك";
+let SN="سازين";
 const CUR = "د.ع", FREE = 50000, SHIP = 5000;
 const CATS = [
   {k:"best",n:"الأكثر مبيعًا"},{k:"sets",n:"مجموعات توفيرية"},
@@ -463,7 +538,7 @@ ${cb(x)}<button class="fv" data-fv="${x.id}" aria-label="مفضلة">${FV.has(+x
 const sec = (t,s,l) => `<section class="sec"><h2>${t}</h2>${s?`<p>${s}</p>`:""}<div class="div"><span></span></div></section><div class="grid">${SRT(l).map(card).join("")}</div>`;
 function show(k,ns){ lastK=k;
   const c = CATS.find(x => x.k === k);
-  if(!k){ $("list").innerHTML = sec("جديد لمسة","",CT().filter(x=>x.nw)) + sec("الأكثر مبيعًا","",CT().filter(x=>x.best)); return; }
+  if(!k){ $("list").innerHTML = sec("جديد سازين","",CT().filter(x=>x.nw)) + sec("الأكثر مبيعًا","",CT().filter(x=>x.best)); return; }
   const l = k==="best" ? CT().filter(x=>x.best) : k==="fav" ? CT().filter(x=>FV.has(+x.id)) : CT().filter(x=>x.cat===k);
   $("list").innerHTML = sec(c.n,"",l) + `<div style="text-align:center;padding:12px"><button class="add" style="width:auto;padding:10px 28px" data-all>عرض الكل</button></div>`;
   if(!ns) $("list").scrollIntoView();
@@ -728,7 +803,7 @@ if(window.FIREBASE_CONFIG){
  $("owo").onclick=async()=>{try{localStorage.removeItem("owem")}catch(e){}try{await firebase.auth().signOut()}catch(e){}location.reload()};
 }
 
-function BR(n,se){n=(n||"").trim()||"لمسة كوزمتك";const lg=n==="لمسة كوزمتك"?"لمسة":n,sub=se?se:(n==="لمسة كوزمتك"?"Cosmetics":"");SN=n;document.title=n;
+function BR(n,se){n=(n||"").trim();if(!n||n==="لمسة كوزمتك"||n==="سازين كوزمتك")n="سازين";const lg=n,sub=se?se:(n==="سازين"?"Cosmetics":"");SN=n;document.title=n;
  document.querySelectorAll(".logo b").forEach(e=>{const s=!!e.closest("#splash");e.textContent=lg;e.style.fontSize=lg.length>12?(s?"1.8rem":"1.1rem"):lg.length>8?(s?"2.3rem":"1.4rem"):""});
  document.querySelectorAll(".logo i").forEach(e=>{e.textContent=sub});
  document.querySelectorAll(".sn").forEach(e=>{e.textContent=n});
